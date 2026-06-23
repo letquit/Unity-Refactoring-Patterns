@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9342827bcd40b2a5b6bd8aafe52bc7, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponConfig
+  weaponName: Starter Sword
+  damage: 10
+  weaponType: 0
+  range: 0
+  prefab: {fileID: 3832907126045494399, guid: 814bf5330d46eeb4a95fa25d1524e314, type: 3}
+  icon: {fileID: 0}
+  animationName: Attack01_SwordAndShiled
+  attackStrategy: {fileID: 0}
